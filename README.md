@@ -12,6 +12,7 @@ List of coding questions successfully solved
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -31,5 +32,10 @@ List of coding questions successfully solved
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->

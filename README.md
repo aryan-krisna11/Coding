@@ -9,6 +9,7 @@ List of coding questions successfully solved
 | [0191-number-of-1-bits](https://github.com/aryan-krisna11/Coding/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/aryan-krisna11/Coding/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
+| [0461-hamming-distance](https://github.com/aryan-krisna11/Coding/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/aryan-krisna11/Coding/tree/master/0476-number-complement) |
 ## Math
 |  |

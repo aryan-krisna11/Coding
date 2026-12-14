@@ -42,4 +42,16 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
+## Array
+|  |
+| ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
+## Sorting
+|  |
+| ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
 <!---LeetCode Topics End-->

@@ -19,6 +19,7 @@ List of coding questions successfully solved
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/aryan-krisna11/Coding/tree/master/0507-perfect-number) |
+| [0728-self-dividing-numbers](https://github.com/aryan-krisna11/Coding/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryan-krisna11/Coding/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Divide and Conquer

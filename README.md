@@ -11,6 +11,7 @@ List of coding questions successfully solved
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/aryan-krisna11/Coding/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/aryan-krisna11/Coding/tree/master/0476-number-complement) |
+| [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 ## Math
 |  |
 | ------- |
@@ -40,6 +41,7 @@ List of coding questions successfully solved
 | ------- |
 | [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
+| [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 ## Number Theory
 |  |
 | ------- |
@@ -48,6 +50,7 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -56,4 +59,12 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
+## Matrix
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->

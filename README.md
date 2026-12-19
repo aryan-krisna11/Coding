@@ -51,6 +51,7 @@ List of coding questions successfully solved
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
+| [0977-squares-of-a-sorted-array](https://github.com/aryan-krisna11/Coding/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,10 +60,12 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/aryan-krisna11/Coding/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
+| [0977-squares-of-a-sorted-array](https://github.com/aryan-krisna11/Coding/tree/master/0977-squares-of-a-sorted-array) |
 ## Matrix
 |  |
 | ------- |

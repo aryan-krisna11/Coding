@@ -11,6 +11,7 @@ List of coding questions successfully solved
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/aryan-krisna11/Coding/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/aryan-krisna11/Coding/tree/master/0476-number-complement) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 ## Math
 |  |
@@ -21,6 +22,7 @@ List of coding questions successfully solved
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/aryan-krisna11/Coding/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/aryan-krisna11/Coding/tree/master/0728-self-dividing-numbers) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryan-krisna11/Coding/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Divide and Conquer
@@ -70,4 +72,8 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
+## Primality Test
+|  |
+| ------- |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 <!---LeetCode Topics End-->

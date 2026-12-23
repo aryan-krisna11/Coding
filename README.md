@@ -21,6 +21,7 @@ List of coding questions successfully solved
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/aryan-krisna11/Coding/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/aryan-krisna11/Coding/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/aryan-krisna11/Coding/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -34,6 +35,7 @@ List of coding questions successfully solved
 | ------- |
 | [0231-power-of-two](https://github.com/aryan-krisna11/Coding/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/aryan-krisna11/Coding/tree/master/0509-fibonacci-number) |
 ## String
 |  |
 | ------- |
@@ -83,4 +85,12 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0825-friends-of-appropriate-ages](https://github.com/aryan-krisna11/Coding/tree/master/0825-friends-of-appropriate-ages) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/aryan-krisna11/Coding/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/aryan-krisna11/Coding/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

@@ -13,6 +13,7 @@ List of coding questions successfully solved
 | [0476-number-complement](https://github.com/aryan-krisna11/Coding/tree/master/0476-number-complement) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
+| [1009-complement-of-base-10-integer](https://github.com/aryan-krisna11/Coding/tree/master/1009-complement-of-base-10-integer) |
 ## Math
 |  |
 | ------- |

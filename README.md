@@ -26,6 +26,7 @@ List of coding questions successfully solved
 | [0509-fibonacci-number](https://github.com/aryan-krisna11/Coding/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/aryan-krisna11/Coding/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [1103-distribute-candies-to-people](https://github.com/aryan-krisna11/Coding/tree/master/1103-distribute-candies-to-people) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryan-krisna11/Coding/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Divide and Conquer
@@ -49,6 +50,7 @@ List of coding questions successfully solved
 | [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
+| [1103-distribute-candies-to-people](https://github.com/aryan-krisna11/Coding/tree/master/1103-distribute-candies-to-people) |
 ## Number Theory
 |  |
 | ------- |

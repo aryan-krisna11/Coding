@@ -33,6 +33,7 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/aryan-krisna11/Coding/tree/master/0191-number-of-1-bits) |
+| [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
 ## Recursion
 |  |
 | ------- |
@@ -58,6 +59,7 @@ List of coding questions successfully solved
 ## Array
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0825-friends-of-appropriate-ages](https://github.com/aryan-krisna11/Coding/tree/master/0825-friends-of-appropriate-ages) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
@@ -70,6 +72,7 @@ List of coding questions successfully solved
 ## Sorting
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0825-friends-of-appropriate-ages](https://github.com/aryan-krisna11/Coding/tree/master/0825-friends-of-appropriate-ages) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryan-krisna11/Coding/tree/master/0977-squares-of-a-sorted-array) |
@@ -108,4 +111,12 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/aryan-krisna11/Coding/tree/master/1051-height-checker) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->

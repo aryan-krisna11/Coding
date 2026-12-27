@@ -29,6 +29,7 @@ List of coding questions successfully solved
 | [1103-distribute-candies-to-people](https://github.com/aryan-krisna11/Coding/tree/master/1103-distribute-candies-to-people) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryan-krisna11/Coding/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/aryan-krisna11/Coding/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -45,6 +46,7 @@ List of coding questions successfully solved
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
+| [3894-traffic-signal-color](https://github.com/aryan-krisna11/Coding/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -52,6 +54,7 @@ List of coding questions successfully solved
 | [0412-fizz-buzz](https://github.com/aryan-krisna11/Coding/tree/master/0412-fizz-buzz) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 | [1103-distribute-candies-to-people](https://github.com/aryan-krisna11/Coding/tree/master/1103-distribute-candies-to-people) |
+| [3894-traffic-signal-color](https://github.com/aryan-krisna11/Coding/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |

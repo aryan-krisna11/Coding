@@ -27,6 +27,7 @@ List of coding questions successfully solved
 | [0728-self-dividing-numbers](https://github.com/aryan-krisna11/Coding/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/aryan-krisna11/Coding/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1103-distribute-candies-to-people](https://github.com/aryan-krisna11/Coding/tree/master/1103-distribute-candies-to-people) |
+| [1185-day-of-the-week](https://github.com/aryan-krisna11/Coding/tree/master/1185-day-of-the-week) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aryan-krisna11/Coding/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryan-krisna11/Coding/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3894-traffic-signal-color](https://github.com/aryan-krisna11/Coding/tree/master/3894-traffic-signal-color) |

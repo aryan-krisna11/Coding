@@ -6,6 +6,7 @@ List of coding questions successfully solved
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/aryan-krisna11/Coding/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/aryan-krisna11/Coding/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/aryan-krisna11/Coding/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/aryan-krisna11/Coding/tree/master/0342-power-of-four) |
@@ -34,6 +35,7 @@ List of coding questions successfully solved
 ## Divide and Conquer
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/aryan-krisna11/Coding/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/aryan-krisna11/Coding/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
 ## Recursion

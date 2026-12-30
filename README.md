@@ -18,6 +18,7 @@ List of coding questions successfully solved
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aryan-krisna11/Coding/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/aryan-krisna11/Coding/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/aryan-krisna11/Coding/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/aryan-krisna11/Coding/tree/master/0326-power-of-three) |
@@ -65,6 +66,7 @@ List of coding questions successfully solved
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aryan-krisna11/Coding/tree/master/0048-rotate-image) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryan-krisna11/Coding/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0825-friends-of-appropriate-ages](https://github.com/aryan-krisna11/Coding/tree/master/0825-friends-of-appropriate-ages) |
@@ -92,6 +94,7 @@ List of coding questions successfully solved
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aryan-krisna11/Coding/tree/master/0048-rotate-image) |
 | [0832-flipping-an-image](https://github.com/aryan-krisna11/Coding/tree/master/0832-flipping-an-image) |
 ## Primality Test
 |  |
